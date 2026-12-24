@@ -34,6 +34,7 @@ Projeto de análise de dados desenvolvido com o objetivo de explorar informaçõ
 ## Dashboard
 
 Dashboard desenvolvido no Power BI para visualizar os principais indicadores e resultados das análises.
+![Dashboard Power BI](dashboard_olist.png)
 
 ## Fonte dos dados
 
