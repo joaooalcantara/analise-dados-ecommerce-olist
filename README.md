@@ -14,6 +14,10 @@ Projeto de análise de dados desenvolvido com o objetivo de explorar informaçõ
 - PostgreSQL
 - Power BI
 
+## Consultas SQL
+
+As consultas desenvolvidas durante o projeto estão disponíveis no arquivo [analises_olist.sql](analises_olist.sql).
+
 ## Etapas do projeto
 
 1. Importação e armazenamento dos dados no PostgreSQL.
